@@ -53,9 +53,9 @@ for the consumer upgrade guide.
   declares its UI and emits `finished({ completed })`; the orchestrator records
   completion and unmounts them.
 - **Completion state moved to cookies** (SSR-readable, no flash):
-  - `disclaimerAccepted` (localStorage, JSON-encoded) → `disclaimer-accepted` (cookie)
-  - `changelogs-last-read` (localStorage, raw) → `changelogs-last-read` (cookie)
-  - `tour-completed` (cookie) — unchanged
+    - `disclaimerAccepted` (localStorage, JSON-encoded) → `disclaimer-accepted` (cookie)
+    - `changelogs-last-read` (localStorage, raw) → `changelogs-last-read` (cookie)
+    - `tour-completed` (cookie) — unchanged
 - **`<Disclaimer>` props** — `disclaimerVersion` removed (orchestrator owns the
   version via runtimeConfig). The `appName` / `contentHtml` / `postfixHtml` /
   `confirmationText` props remain; the orchestrator forwards them from
