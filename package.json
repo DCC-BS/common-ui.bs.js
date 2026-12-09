@@ -88,6 +88,6 @@
         "vue-pdf-embed": "^2.1.6",
         "markdown-it": "15.0.3",
         "semver": "7.8.6",
-        "tailwind-merge": "3.7.2"
+        "tailwind-merge": "3.7.3"
     }
 }
