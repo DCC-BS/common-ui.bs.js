@@ -2,7 +2,7 @@
     "name": "nuxt-app",
     "dependencies": {
         "@nuxt/icon": "2.6.5",
-        "@nuxt/ui": "4.13.1",
+        "@nuxt/ui": "4.13.2",
         "@nuxtjs/i18n": "10.8.0",
         "motion-v": "2.14.0",
         "nuxt": "4.7.1",
